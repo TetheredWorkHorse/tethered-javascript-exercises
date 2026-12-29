@@ -27,4 +27,4 @@ let strings1 = ["Hare", "Krishna", "Hare", "Krishna",
   "Krishna", "Krishna", "Hare", "Hare", ":-O"
 ];
 
-alert( unique(strings1) );
+console.log( unique(strings1) );
